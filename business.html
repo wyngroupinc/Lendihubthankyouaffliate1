@@ -34,6 +34,12 @@ src="https://www.facebook.com/tr?id=1633322521033328&ev=PageView&noscript=1"
 /* scoped: portal additions */
 .lh-signin{font-size:14px;margin-top:10px;color:var(--muted,#6b7772);}
 .lh-signin a{color:var(--green,#1d704e);font-weight:700;}
+.lh-safe{display:grid;gap:6px;margin:14px auto 0;max-width:420px;}
+.lh-safe p{display:flex;gap:8px;align-items:flex-start;margin:0;font-size:13px;line-height:1.45;color:var(--muted,#6b7772);text-align:left;}
+.lh-safe svg{width:16px;height:16px;flex:none;margin-top:1px;fill:none;stroke:var(--green,#1d704e);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.lh-safe--dark p{color:rgba(255,255,255,.7);}
+.lh-safe--dark svg{stroke:#fff;}
+@media (min-width:900px){.hero-split__text .lh-safe{margin-left:0;}}
 .lh-track{max-width:720px;margin:36px auto 0;padding:22px 18px 18px;background:var(--cream,#f7f3ec);
   border:1px solid var(--border,#e7e2d9);border-radius:14px;text-align:center;}
 .lh-track__label{font-weight:700;color:var(--navy,#14201c);font-size:15px;margin:0 0 16px;}
@@ -92,6 +98,7 @@ src="https://www.facebook.com/tr?id=1633322521033328&ev=PageView&noscript=1"
     <p class="body-text mb-24">Most owners ask when money is tight, which is exactly when those three months look worst. If you have had a strong run, now is the time.</p>
     <a href="/form" class="btn btn--navy btn--pulse" style="font-size:19px;">See Where My Last 90 Days Land →</a>
     <p class="btn-sub">See if you qualify in 60 seconds. Free.</p>
+    <div class="lh-safe"><p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Your information is secure and protected by bank-level 256-bit encryption.</span></p><p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Checking your options will not affect your credit score.</span></p></div>
     <p class="lh-signin">Already started? <a href="https://apply.lendihub.com">Sign in to finish</a>.</p>
       </div>
       <div class="hero-split__media">
@@ -648,6 +655,7 @@ src="https://www.facebook.com/tr?id=1633322521033328&ev=PageView&noscript=1"
     <p style="font-size:18px;color:rgba(255,255,255,.78);margin-bottom:26px;line-height:1.55;">It takes about a minute and costs you nothing.</p>
     <a href="/form" class="btn btn--green btn--pulse" style="font-size:19px;">See Where My Last 90 Days Land →</a>
     <p class="btn-sub" style="color:rgba(255,255,255,.6);">60 seconds &nbsp;·&nbsp; Free &nbsp;·&nbsp; Nothing binding</p>
+    <div class="lh-safe lh-safe--dark"><p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Your information is secure and protected by bank-level 256-bit encryption.</span></p><p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Checking your options will not affect your credit score.</span></p></div>
     <p class="lh-signin" style="color:rgba(255,255,255,.6);">Already started? <a href="https://apply.lendihub.com" style="color:#fff;">Sign in to finish</a>.</p>
   </div>
 </section>
