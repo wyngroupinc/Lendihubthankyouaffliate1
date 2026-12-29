@@ -85,6 +85,22 @@ src="https://www.facebook.com/tr?id=1633322521033328&ev=PageView&noscript=1"
 .lh-fact svg{width:20px;height:20px;flex:none;margin-top:1px;}
 .lh-addr{font-size:15px;line-height:1.6;color:var(--text-mid,#4a4a45);}
 .lh-addr a{color:var(--green,#1d704e);font-weight:700;}
+
+/* start buttons: a pulse you can see (scoped to this page) */
+@keyframes lhPulse{
+  0%{transform:scale(1);box-shadow:0 4px 20px rgba(11,35,67,.25),0 0 0 0 rgba(29,112,78,.5);}
+  60%{transform:scale(1.035);box-shadow:0 8px 28px rgba(11,35,67,.35),0 0 0 16px rgba(29,112,78,0);}
+  100%{transform:scale(1);box-shadow:0 4px 20px rgba(11,35,67,.25),0 0 0 0 rgba(29,112,78,0);}
+}
+@keyframes lhPulseLight{
+  0%{transform:scale(1);box-shadow:0 4px 20px rgba(0,0,0,.25),0 0 0 0 rgba(255,255,255,.5);}
+  60%{transform:scale(1.035);box-shadow:0 8px 28px rgba(0,0,0,.35),0 0 0 16px rgba(255,255,255,0);}
+  100%{transform:scale(1);box-shadow:0 4px 20px rgba(0,0,0,.25),0 0 0 0 rgba(255,255,255,0);}
+}
+.btn.lh-pulse{animation:lhPulse 1.8s ease-out infinite;}
+.btn.btn--green.lh-pulse{animation-name:lhPulseLight;}
+.btn.lh-pulse:hover{animation-play-state:paused;}
+@media (prefers-reduced-motion:reduce){.btn.lh-pulse{animation:none;}}
 </style>
 </head>
 <body>
@@ -111,7 +127,7 @@ src="https://www.facebook.com/tr?id=1633322521033328&ev=PageView&noscript=1"
         <h1 class="heading heading--xl mb-14">Get funded on your <span style="color:var(--green);text-decoration:underline;text-decoration-color:rgba(52,192,148,.4);text-underline-offset:6px;text-decoration-thickness:3px;">bank statements</span>.&nbsp;<span class="br"></span>Not your tax return.</h1>
         <p class="subhead mb-14">Your last three bank statements are the whole application. No tax return. No business plan.</p>
         <p class="body-text mb-24">Open a year or more? Bring in $20,000 a month or more? This is for you.</p>
-        <a href="/form" class="btn btn--navy btn--pulse" style="font-size:19px;">See Where My Last 90 Days Land →</a>
+        <a href="/form" class="btn btn--navy lh-pulse" style="font-size:19px;">See Where My Last 90 Days Land →</a>
         <p class="btn-sub">See if you qualify in 60 seconds. Free.</p>
         <div class="lh-safe"><p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Your information is secure and protected by bank-level 256-bit encryption.</span></p><p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Checking your options will not affect your credit score.</span></p></div>
         <p class="lh-signin">Already started? <a href="https://apply.lendihub.com">Sign in to finish</a>.</p>
@@ -242,7 +258,7 @@ src="https://www.facebook.com/tr?id=1633322521033328&ev=PageView&noscript=1"
     </div>
 
     <div class="text-center mt-32">
-      <a href="/form" class="btn btn--navy">See Where My Last 90 Days Land →</a>
+      <a href="/form" class="btn btn--navy lh-pulse">See Where My Last 90 Days Land →</a>
       <p class="small-text mt-14">Answer a few questions. Know in 60 seconds.</p>
     </div>
   </div>
@@ -335,7 +351,7 @@ src="https://www.facebook.com/tr?id=1633322521033328&ev=PageView&noscript=1"
     </div>
 
     <div class="text-center mt-32">
-      <a href="/form" class="btn btn--navy">See Where My Last 90 Days Land →</a>
+      <a href="/form" class="btn btn--navy lh-pulse">See Where My Last 90 Days Land →</a>
       <p class="small-text mt-14">Free to look. Pick one offer, or pick none.</p>
     </div>
   </div>
@@ -400,7 +416,7 @@ src="https://www.facebook.com/tr?id=1633322521033328&ev=PageView&noscript=1"
     <h2 class="heading heading--lg" style="color:#fff;margin-bottom:16px;">Your last three statements are in your bank app right now.</h2>
     <p style="font-size:18px;color:rgba(255,255,255,.78);margin-bottom:14px;line-height:1.55;">That is the whole application. No tax return.</p>
     <p style="font-size:18px;color:rgba(255,255,255,.78);margin-bottom:26px;line-height:1.55;">It takes about a minute and costs you nothing.</p>
-    <a href="/form" class="btn btn--green btn--pulse" style="font-size:19px;">See Where My Last 90 Days Land →</a>
+    <a href="/form" class="btn btn--green lh-pulse" style="font-size:19px;">See Where My Last 90 Days Land →</a>
     <p class="btn-sub" style="color:rgba(255,255,255,.6);">60 seconds &nbsp;·&nbsp; Free &nbsp;·&nbsp; Nothing binding</p>
     <div class="lh-safe lh-safe--dark"><p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Your information is secure and protected by bank-level 256-bit encryption.</span></p><p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Checking your options will not affect your credit score.</span></p></div>
     <p class="lh-signin" style="color:rgba(255,255,255,.6);">Already started? <a href="https://apply.lendihub.com" style="color:#fff;">Sign in to finish</a>.</p>
